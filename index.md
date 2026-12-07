@@ -1,3 +1,4 @@
-iSecure360/index.md
-iSecure360-resident/index.md
-_config.yml
+# A-SAT app privacy policies
+
+- [iSecure360](./iSecure360/)
+- [iSecure360 Resident](./iSecure360-resident/)
